@@ -1,186 +1,186 @@
-📊 Olist E-Commerce Business Performance Analysis
-📌 Project Overview
+## 📊 Olist E-Commerce Business Performance Analysis
+### 📌 Project Overview
 
-Project Title:
+#### Project Title:
 Olist E-Commerce Business Performance Analysis
 
-Objective:
+#### Objective:
 To analyze transactional data from the Olist marketplace and extract meaningful business insights related to revenue, customer behavior, seller performance, product trends, and operational efficiency using advanced SQL techniques.
 
-🛠 Tools & Technologies Used
+#### 🛠 Tools & Technologies Used
 
-MySQL
+- MySQL
 
-Advanced SQL (CTE, Window Functions, Subqueries)
+- Advanced SQL (CTE, Window Functions, Subqueries)
 
-Aggregations & KPI Modeling
+- Aggregations & KPI Modeling
 
-Relational Database Design
+- Relational Database Design
 
-🗄 Database Design
+#### 🗄 Database Design
 
 The relational schema was designed using the following tables:
 
-customers
+- customers
 
-orders
+- orders
 
-order_items
+- order_items
 
-products
+- products
 
-sellers
+- sellers
 
-order_payments
+- order_payments
 
-✔ Implemented
+#### ✔ Implemented
 
-Primary Keys
+- Primary Keys
 
-Foreign Keys
+- Foreign Keys
 
-Proper Table Relationships
+- Proper Table Relationships
 
-Data Integrity Constraints
+- Data Integrity Constraints
 
-✔ Data Handling
+#### ✔ Data Handling
 
-CSV Bulk Loading
+- CSV Bulk Loading
 
-NULL Value Handling
+- NULL Value Handling
 
-Datetime Format Corrections
+- Datetime Format Corrections
 
-Data Validation Checks
+- Data Validation Checks
 
-📈 Revenue Analysis
-Key Metrics Analyzed
+#### 📈 Revenue Analysis
+##### Key Metrics Analyzed
 
-Total Revenue Generated
+- otal Revenue Generated
 
-Monthly Revenue Trend
+- Monthly Revenue Trend
 
-Top Revenue Generating Products
+- Top Revenue Generating Products
 
-Top Revenue Generating Sellers
+- Top Revenue Generating Sellers
 
-Revenue Contribution by Payment Type
+- Revenue Contribution by Payment Type
 
-Revenue Concentration Risk by State
+- Revenue Concentration Risk by State
 
-Business Insight
+#### Business Insight
 
-Revenue follows a Pareto distribution.
+- Revenue follows a Pareto distribution.
 
-A small percentage of sellers contribute a large portion of total revenue.
+- A small percentage of sellers contribute a large portion of total revenue.
 
-👥 Customer Analysis
-Metrics Calculated
+#### 👥 Customer Analysis
+##### Metrics Calculated
 
-Total Unique Customers
+- Total Unique Customers
 
-Repeat Purchase Rate
+- Repeat Purchase Rate
 
-Customer Lifetime Value (CLV)
+- Customer Lifetime Value (CLV)
 
-High-Value Low-Frequency Customers
+- High-Value Low-Frequency Customers
 
-Monthly Customer Churn Rate
+- Monthly Customer Churn Rate
 
-Key Insight
+##### Key Insight
 
-A significant percentage of customers make only one purchase.
+- A significant percentage of customers make only one purchase.
 
-Indicates strong opportunity for retention-focused strategies.
+- Indicates strong opportunity for retention-focused strategies.
 
-🚚 Seller Performance Analysis
-Metrics
+#### 🚚 Seller Performance Analysis
+###### Metrics
 
-Revenue Per Seller
+- Revenue Per Seller
 
-Average Delivery Time Per Seller
+- Average Delivery Time Per Seller
 
-Fastest and Slowest Sellers
+- Fastest and Slowest Sellers
 
-Top 20% Seller Revenue Contribution (Pareto Analysis)
+- Top 20% Seller Revenue Contribution (Pareto Analysis)
 
-Business Insight
+##### Business Insight
 
-Revenue is highly concentrated among top-performing sellers.
+- Revenue is highly concentrated among top-performing sellers.
 
-Monitoring seller performance is crucial for revenue stability.
+- Monitoring seller performance is crucial for revenue stability.
 
-📦 Product Analysis
-Metrics
+#### 📦 Product Analysis
+##### Metrics
 
-Most Sold Products
+- Most Sold Products
 
-Highest Revenue Products
+- Highest Revenue Products
 
-Category-wise Revenue
+- Category-wise Revenue
 
-Category Cancellation Rate
+- Category Cancellation Rate
 
-Category Average Order Value (AOV)
+- Category Average Order Value (AOV)
 
-Key Insight
+##### Key Insight
 
-Some product categories generate high revenue but show elevated cancellation rates.
+- Some product categories generate high revenue but show elevated cancellation rates.
 
-Indicates potential operational inefficiencies.
+- Indicates potential operational inefficiencies.
 
-📊 Business KPIs Developed
+#### 📊 Business KPIs Developed
 
-Total Revenue
+- Total Revenue
 
-Total Orders
+- Total Orders
 
-Total Customers
+- Total Customers
 
-Average Order Value (AOV)
+- Average Order Value (AOV)
 
-Repeat Purchase Rate
+- Repeat Purchase Rate
 
-Monthly Revenue Growth (MoM %)
+- Monthly Revenue Growth (MoM %)
 
-Customer Churn Rate
+- Customer Churn Rate
 
-Revenue Concentration Percentage
+- Revenue Concentration Percentage
 
-🚀 Advanced Analytics Implemented
+#### 🚀 Advanced Analytics Implemented
 
-Window Functions (LAG, ROW_NUMBER, OVER)
+- Window Functions (LAG, ROW_NUMBER, OVER)
 
-Pareto (80/20) Revenue Analysis
+- Pareto (80/20) Revenue Analysis
 
-Monthly Churn Analysis
+- Monthly Churn Analysis
 
-Customer Segmentation (RFM Base)
+- Customer Segmentation (RFM Base)
 
-Revenue Volatility Analysis
+- Revenue Volatility Analysis
 
-💡 Business Recommendations
+#### 💡 Business Recommendations
 
-Focus retention campaigns on one-time buyers.
+- Focus retention campaigns on one-time buyers.
 
-Improve delivery performance in high-revenue states.
+- Improve delivery performance in high-revenue states.
 
-Monitor high cancellation product categories.
+- Monitor high cancellation product categories.
 
-Reduce dependency on revenue-concentrated markets.
+- Reduce dependency on revenue-concentrated markets.
 
-Provide incentives to top-performing sellers.
+- Provide incentives to top-performing sellers.
 
-🏁 Conclusion
+#### 🏁 Conclusion
 
-This project demonstrates:
+##### This project demonstrates:
 
-Strong SQL proficiency
+- Strong SQL proficiency
 
-Business KPI understanding
+- Business KPI understanding
 
-Advanced analytical thinking
+- Advanced analytical thinking
 
-Ability to convert raw data into actionable insights
+- Ability to convert raw data into actionable insights
 
-Readiness for Data Analyst roles
+- Readiness for Data Analyst roles
